@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+setlocale(LC_ALL, "Russian");
+int number;
+    int i = 1; // счетчик от 1 до 10
+    int i = 1;
+
+
+    // Запрос числа у пользователя
+cout << "[ + ] Введите число: ";
+cin >> number;
+
+    // Используем цикл while для вывода таблицы умножения
+   
+while (i <= 10) {
+cout << "[ + ] " << number << " × " << i << " = " << number * i << endl;
+i++;
+}
+
+return 0;
+}
